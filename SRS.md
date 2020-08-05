@@ -47,8 +47,8 @@ Contents
 
 3.	Requirements										6
 
-3.1.	Functional Requirements 							6
-3.2. 	Non-Functional Requirements 						7
+3.1.	Functional Requirements 							6-8
+3.2. 	Non-Functional Requirements 						9
  
 Chapter1
 Introduction
