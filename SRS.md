@@ -15,7 +15,7 @@ Mir Md. Moshiu Islam (163 2376 642)
 
 
 CSE 327, Summer 2020
-North South University, Bangladesh.
+North-South University, Bangladesh.
 
 
 
@@ -59,7 +59,7 @@ The purpose of this project is to provide a web application that is finding out 
 This project has been implemented under the guidance of our course instructor. This project is a prototype for the solution of your car's problem, and it is restricted within the developers and admin.
 
 1.3	Intended Use
-From the perspective of our country Bangladesh, we are now growing so fast, and we are also using the technologies in everyday life. So, we are trying to provide hassle free life for the car owners. Besides, our company provides specially trained workshops services. So, this project is useful for Our Company and as well as to the customers. 
+From the perspective of our country Bangladesh, we are now growing so fast, and we are also using the technologies in everyday life. So, we are trying to provide hassle-free life for the car owners. Besides, our company provides specially trained workshops services. So, this project is useful for Our Company and as well as to the customers. 
 
 1.4	Product Scope
 From the project purpose, the idea of "Solution Brisk" comes in. The workshop owners can register with our webpage to provide their services through our website.  On the other hand, customers can visit our website without login, but to get the demanded services, they need to sign up and then log in. Then customers will choose their selected area to get the services. After choosing their selected area database will show them different categories of workshops in that area. Customers will see different types of workshops, such as the Premium category and Normal Category. The type will be based on customer satisfaction, reviews, ratings, and also the best service provider of the country. After seeing the details, the customer will select a workshop, and then they will get a list of services lists provided by the service provider(workshop) owners and also by us. Then customers will select the services they need, and they will get an appointment based on availability. 
@@ -90,17 +90,17 @@ Admins can be able to:
 -Add/Delete a new post.
 -Update new post
 -Should be provided many packages
--Admins can access the all profile and they can deal with the customer service order. 
+-Admins can access all profile and they can deal with the customer service order. 
 Service Provider:
 If a service provider joins our system, they need to submit a required form and if it is confirmed by admins then the service provider can join our system and admins create his/her profile.
 
 Customer:
 customer should be able to do the following functions:
--Customer should be able to see post, see service provider profile, see the latest photos and packages but they must log in first.
--customer can hire a service.
+-Customers should be able to see post, see service provider profile, see the latest photos and packages but they must log in first.
+-Customers can hire a service.
 -customer can like or comment on any post
--customer can give rating for the provided service
--customer can get a serial in the service providing outlets.
+-customer can give a rating for the provided service
+-Customers can get a serial in the service providing outlets.
 
 
 2.2 	User Needs
@@ -111,7 +111,7 @@ Once a consumer lands on our website, some simple things can help:
 -Customer reviews: Users love to know that there are other satisfied customers so make sure they know that.
 -Functions: Function can help a customer to generate an idea about our website.
 -Features: How functions are implemented. Some user has strong preferences they feel they need. Our system has simple features so that customers should easily select a service or hire a service provider.
--Information: Customers should need the information to order a service or hire the service provider our systems. So, they must need to know about service cost, photographer information before ordering any service or hire a provider. Our system provides this information.
+-Information: Customers should need the information to order a service or hire the service provider of our systems. So, they must need to know about service costs, photographer information before ordering any service or hire a provider. Our system provides this information.
 
 
 
@@ -126,39 +126,115 @@ Operating environment for the Solution Brisk is listed below:
 2.4 	Constraints
 
 These might include:
--The system should be developed using PHP platforms for backend.
+-The system should be developed using PHP platforms for the backend.
 -The system should be run on the Windows system.
--The system should be developed using technologies as HTML, CSS, BOOTSTRAP, AJAX, MYSQL, JAVASCRIP for frontend.
--These systems have limitations if a customer wants to rate, comment or order service. Customers must need to register for our website. Then the customer should rate, comment or order service and also see the car service provider profile.
--From database all car service point profile has a dynamic website. So, the customer must need to clicks on the profile know about details the service provider and also hire a provider.
+-The system should be developed using technologies like HTML, CSS, BOOTSTRAP, AJAX, MYSQL, JAVASCRIPT for frontend.
+-These systems have limitations if a customer wants to rate, comment, or order service. Customers must need to register for our website. Then the customer should rate, comment, or order service and also see the car service provider profile.
+-From the database, all car service point profile has a dynamic website. So, the customer must need to clicks on the profile to know about details of the service provider and also hire a provider.
 -Admins can regulate bad comments and also delete the post. 
 
 2.5 	Assumptions
 Let us assume that this is distributed in our system and it is used in the following application:
--We get a review of service center. So, if any car service provider leaves from our package system then we can choose another service center from a customer review.
+-We get a review of the service center. So, if any car service provider leaves from our package system then we can choose another service center from a customer review.
 -Package car services and single car service profile pages had on the same page. So, users can compare among service providers. Furthermore, they can send a text to an admin.
--In home page, all features links we will provide in different ways, so user can find out features easily.
+-On the home page, all features links we will provide in different ways, so the user can find out features easily.
 
 
 Chapter 3
-Requirements 
-3.1 	Functional Requirements
-3.1.1. Login
-3.1.2. Register
-3.1.3. Hot maintenance
-3.1.4. Promotional maintenance
-3.1.5. Authentic service partners
-3.1.6. Get into the queue
-3.1.7. Hot sales
-3.1.8. Advance monitoring
-3.1.9. Become a prime member
-3.1.10. Payment
-3.1.11. Order Card
-3.1.12. Social media login Api
-3.1.13. Services near you
-3.1.14. Home Service
-3.1.15. Ratings
-3.1.16. Comments
+3.1. Requirements 
+
+3.1.1. Functional requirement 1.1
+ID: FR1
+Title: User Login -Web Application
+Description: As a user, I want to login to the web application, so that I can enjoy the service of this application.
+Confirmation: 
+•	User has to click the login panel to get to a separate page, where he’s to write his username and password to log in the web-application.
+•	User can also log in by clicking the Google login option panel to login by Google ID.
+•	User can also log in by clicking the Facebook login option panel to login by Facebook ID.
+•	User can also click the Register/Sign-up button to register to use the application.  
+•	User can also abort the whole login process by clicking the default back or return button of the browser or by clicking the logo at top. 
+
+3.1.2. Function requirement 1.2
+ID: FR2
+Title: User Registration - Web application
+Description: As a user, I want to register for a create a personal account, so that I can quickly register form to web application. The user must provide the first name, last name, email address, and password. Furthermore, the user must confirm their email and password
+Confirmation:
+•	Success – registered account and refer to login page
+•	Your registration successfully.
+•	Failure – display message:
+a)	“Email address in the wrong format”
+b)	“Your email address Don’t match, please try again”
+c)	“Your Password Don’t match, please try again”
+d)	"You can’t blank your email"
+e)	"You can’t blank your password"
+f)	"Password must character 5-32 space"
+
+3.1.3. Functional requirement 1.3
+ID: FR3
+Title: User Search – Web Application.
+Description: As a user, I want to look up for the best-selling services, so that I can quickly decide my service choices.
+Confirmation: 
+•	User has to click the Best-Selling panel to see the best-selling services at that moment. 
+•	User can access to each service separately to know the details.
+•	User can add this service to his cart.
+•	User can confirm the service order from the cart and going to have a notification on that.
+•	User can also remove the service from the cart and also bookmark the service for later.
+
+3.1.4. Functional requirement 1.4
+ID: FR4
+Title: User Search-Web Application.
+Description: As a user, I want to look up for the promotional services in the application. So that I can get a discount on the services I’m ordering.
+Confirmation:
+•	User has to click the Promotional panel to see the Promotional services at that moment. 
+•	User can access to each service separately to know the discount details.
+•	User can add this service to his cart.
+•	User can confirm the service order from the cart and going to have a notification on that.
+•	User can also remove the service from the cart.
+
+
+3.1.5. Functional requirement 1.5
+ID: FR5
+Title: User Search-Web Application.
+Description: As a user, I want lookup for an authentic service center, so that I can have service from an authentic service center with professional mechanics.
+Confirmation:
+•	User has to click the Authentic Service panel to see the service centers.  
+•	User can access to each service separately to know about the service charge and time consumption.
+•	User can get a serial schedule from that service center to take his vehicle.
+•	Users can also communicate with them by making an appointment. 
+•	User can pay in advance to book an appointment in that service center.
+•	User can bookmark this service for later use also.
+
+3.1.6. Function requirement 1.6
+ID: FR6
+Title: User Payment - Web application
+Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send it to money.
+Confirmation:
+•	User wants to pay using a new payment method, click the New Payment Method.
+•	For a specific payment method(credit/debit/bkash) in the Amount to Charge field, enter the amount that the customer wants to pay by using the payment method.
+•	Click Confirm., The order is confirmed and the Order Summary screen is displayed
+
+3.1.7. Function requirement 1.7
+ID: FR7
+Title: User Home Service-Web application
+Description: As a user, I want to service nearby centers so that I can easily decide my home service.
+Confirmation:
+•	User has the facility of the rich maps provided by Google.
+•	Some locations will be identified by customizing a fixed range of local areas.
+•	It will easily help him/her out to find a near home service.
+
+3.1.8. Functional requirement 1.8
+ID: FR8
+Title: Rating and comments
+Description: As a user, I want to review order so that others can see the reviews of choosing orders.
+Confirmation:
+•	As a user, I have to find which service I take and click on it.
+•	Then the user has to find the review section and click on it.
+•	 Then the user can rate that by 5 circles and click on the comments box.
+•	User can comment on the comments box of which services users take from here.
+•	When finished the writing comments then click on send.
+•	Then every user can see the rating and comments on our website
+
+
 
 
 
