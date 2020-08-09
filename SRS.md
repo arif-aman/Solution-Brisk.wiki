@@ -143,16 +143,18 @@ Let us assume that this is distributed in our system and it is used in the follo
 Chapter 3
 3.1. Requirements 
 
-3.1.1. Functional requirement 1.1
-ID: FR1
-Title: User Login -Web Application
-Description: As a user, I want to login to the web application, so that I can enjoy the service of this application.
+3.1.0. Functional requirement 1.0
+ID: FR0
+Title: User Login/Login -Web Application
+Description: As a user, I want to login/logout in the web application, so that I can enjoy the service of this application.
 Confirmation: 
 •	User has to click the login panel to get to a separate page, where he’s to write his username and password to log in the web-application.
 •	User can also log in by clicking the Google login option panel to login by Google ID.
 •	User can also log in by clicking the Facebook login option panel to login by Facebook ID.
-•	User can also click the Register/Sign-up button to register to use the application.  
+•	User can also click the Register/Sign-up button to register to use the application. 
 •	User can also abort the whole login process by clicking the default back or return button of the browser or by clicking the logo at top. 
+•	User can also log out by clicking the logout button at the top right of the page.
+ 
 
 3.1.2. Function requirement 1.2
 ID: FR2
