@@ -195,27 +195,24 @@ Confirmation:
 •	Use can avail the emergency service without any registration or any time killing ad. 
 
 
-
-3.1.5. Functional requirement 1.5
-ID: FR5
-Title: User Search-Web Application.
-Description: As a user, I want lookup for an authentic service center, so that I can have service from an authentic service center with professional mechanics.
+3.1.4. Functional requirement 1.4
+ID: FR4
+Title: User Tips/Suggestion-Web Application.
+Description: As a user, I want to know some tips to simply take care of my vehicle and also have some suggestions, so that I can keep my vehicle environment clean and anti-bacterial condition.
 Confirmation:
-•	User has to click the Authentic Service panel to see the service centers.  
-•	User can access to each service separately to know about the service charge and time consumption.
-•	User can get a serial schedule from that service center to take his vehicle.
-•	Users can also communicate with them by making an appointment. 
-•	User can pay in advance to book an appointment in that service center.
-•	User can bookmark this service for later use also.
+•	Users can simply know about the Tips and Suggestions by scrolling down on every page.
+•	User can have full access to the whole Tips and Suggestion page by clicking the panel below the page.
+•	Users will have access to different tips for every season and weather.
 
-3.1.6. Function requirement 1.6
-ID: FR6
+3.1.5. Function requirement 1.5
+ID: FR5
 Title: User Payment - Web application
-Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send it to money.
+Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send to money.
 Confirmation:
 •	User wants to pay using a new payment method, click the New Payment Method.
 •	For a specific payment method(credit/debit/bkash) in the Amount to Charge field, enter the amount that the customer wants to pay by using the payment method.
 •	Click Confirm., The order is confirmed and the Order Summary screen is displayed
+
 
 3.1.7. Function requirement 1.7
 ID: FR7
