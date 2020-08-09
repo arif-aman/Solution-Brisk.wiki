@@ -214,26 +214,27 @@ Confirmation:
 •	Click Confirm., The order is confirmed and the Order Summary screen is displayed
 
 
-3.1.7. Function requirement 1.7
-ID: FR7
+3.1.6. Function requirement 1.6
+ID: FR6
 Title: User Home Service-Web application
 Description: As a user, I want to service nearby centers so that I can easily decide my home service.
 Confirmation:
-•	User has the facility of the rich maps provided by Google.
+•	Users have the facility of the rich map provided by Google.
 •	Some locations will be identified by customizing a fixed range of local areas.
 •	It will easily help him/her out to find a near home service.
 
-3.1.8. Functional requirement 1.8
-ID: FR8
+3.1.7. Functional requirement 1.7
+ID: FR7
 Title: Rating and comments
 Description: As a user, I want to review order so that others can see the reviews of choosing orders.
 Confirmation:
 •	As a user, I have to find which service I take and click on it.
 •	Then the user has to find the review section and click on it.
-•	 Then the user can rate that by 5 circles and click on the comments box.
+•	Then the user can rate that by 5 circles and click on the comments box.
 •	User can comment on the comments box of which services users take from here.
 •	When finished the writing comments then click on send.
 •	Then every user can see the rating and comments on our website
+
 
 
 
