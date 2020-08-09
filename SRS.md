@@ -90,7 +90,7 @@ Admins can be able to:
 -Add/Delete a new post.
 -Update new post
 -Should be provided many packages
--Admins can access all profile and they can deal with the customer service order. 
+-Admins can access all profiles and they can deal with the customer service order. 
 Service Provider:
 If a service provider joins our system, they need to submit a required form and if it is confirmed by admins then the service provider can join our system and admins create his/her profile.
 
@@ -130,7 +130,7 @@ These might include:
 -The system should be run on the Windows system.
 -The system should be developed using technologies like HTML, CSS, BOOTSTRAP, AJAX, MYSQL, JAVASCRIPT for frontend.
 -These systems have limitations if a customer wants to rate, comment, or order service. Customers must need to register for our website. Then the customer should rate, comment, or order service and also see the car service provider profile.
--From the database, all car service point profile has a dynamic website. So, the customer must need to clicks on the profile to know about details of the service provider and also hire a provider.
+-From the database, all car service point profile has a dynamic website. So, the customer must need to clicks on the profile to know about the details of the service provider and also hire a provider.
 -Admins can regulate bad comments and also delete the post. 
 
 2.5 	Assumptions
@@ -152,14 +152,14 @@ Confirmation:
 •	User can also log in by clicking the Google login option panel to login by Google ID.
 •	User can also log in by clicking the Facebook login option panel to login by Facebook ID.
 •	User can also click the Register/Sign-up button to register to use the application. 
-•	User can also abort the whole login process by clicking the default back or return button of the browser or by clicking the logo at top. 
+•	User can also abort the whole login process by clicking the default back or return button of the browser or by clicking the logo at the top. 
 •	User can also log out by clicking the logout button at the top right of the page.
  
 
-3.1.2. Function requirement 1.2
-ID: FR2
+3.1.1. Function requirement 1.1
+ID: FR1
 Title: User Registration - Web application
-Description: As a user, I want to register for a create a personal account, so that I can quickly register form to web application. The user must provide the first name, last name, email address, and password. Furthermore, the user must confirm their email and password
+Description: As a user, I want to register for a create a personal account, so that I can quickly register form to the web application. The user must provide the first name, last name, email address, and password. Furthermore, the user must confirm their email and password
 Confirmation:
 •	Success – registered account and refer to login page
 •	Your registration successfully.
