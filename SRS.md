@@ -27,7 +27,7 @@ North-South University, Bangladesh.
 
 Dhaka, July 25, 2020
 
- 
+
 Contents
 
 1.	Introduction 										2
@@ -35,21 +35,23 @@ Contents
 1.1.	Purpose 									2
 1.2.	Intended Audience								2
 1.3.	Intended Use									2
-1.4.	Product Scope								          2-3
+1.4.	Product Scope								        2-3
 
 2.	Overall Description									3-5
 
-2.1.	 	User Classes and characteristics 					          3
-2.2.	 	User Needs									4
+2.1.	 	User Classes and characteristics 				        3
+2.2.	 	User Needs								4
 2.3.	 	Operating Environment							5
-2.4.	 	Constraints 									5
-2.5.	 	Assumption 									5
+2.4.	 	Constraints 								5
+2.5.	 	Assumption 								5
 
 3.	Requirements										6-10
 
 3.1.	Functional Requirements 							6
-3.2. 	Non-Functional Requirements 						9
- 
+3.2. 	Non-Functional Requirements 						        9
+
+<!-- Start --> 
+
 Chapter1
 Introduction
 1.1	Purpose
@@ -176,7 +178,7 @@ ID: FR2
 Title: User Search – Web Application.
 Description: As a user, I want to look up for the Best-selling, Promotional, Authentic services, so that I can quickly decide my service choices.
 Confirmation: 
-•	User has to click the Best-Selling, Promotional, Authentic service panel to see the best-selling, Promotional, Authentic services in that moment. 
+•	User has to click the Best-Selling, Promotional, Authentic service panel to see the best-selling, Promotional, Authentic services at that moment. 
 •	User can access to each service separately to know the details.
 •	User can add this service to his cart.
 •	User can confirm the service order from the cart and going to have a notification on that.
@@ -207,7 +209,7 @@ Confirmation:
 3.1.5. Function requirement 1.5
 ID: FR5
 Title: User Payment - Web application
-Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send to money.
+Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send it to money.
 Confirmation:
 •	User wants to pay using a new payment method, click the New Payment Method.
 •	For a specific payment method(credit/debit/bkash) in the Amount to Charge field, enter the amount that the customer wants to pay by using the payment method.
@@ -235,6 +237,17 @@ Confirmation:
 •	When finished the writing comments then click on send.
 •	Then every user can see the rating and comments on our website
 
+3.1.8. Function requirement 1.8
+ID: FR8
+Title: User Rental Service-Web application
+Description: As a user, I want to Rent a car, so that I can easily go to my destination.
+Confirmation:
+•	User can the car rent service simply by clicking the Car Rent panel from the homepage.
+•	User can rent time costing by depending on the time.
+•	Registered users can enjoy a discount while renting a car.
+•	User will have a priority to rent a car for the whole day packaging system.
+•	User can be assured about the car info and driver info right after confirming a rental service.
+
 
 
 
@@ -256,3 +269,5 @@ Benefits of non-functional requirements:
 -Better speed and performance
 -Better code quality
 -Better security
+
+<!--END-->
