@@ -171,27 +171,29 @@ d)	"You can’t blank your email"
 e)	"You can’t blank your password"
 f)	"Password must character 5-32 space"
 
-3.1.3. Functional requirement 1.3
-ID: FR3
+3.1.2. Functional requirement 1.2
+ID: FR2
 Title: User Search – Web Application.
-Description: As a user, I want to look up for the best-selling services, so that I can quickly decide my service choices.
+Description: As a user, I want to look up for the Best-selling, Promotional, Authentic services, so that I can quickly decide my service choices.
 Confirmation: 
-•	User has to click the Best-Selling panel to see the best-selling services at that moment. 
+•	User has to click the Best-Selling, Promotional, Authentic service panel to see the best-selling, Promotional, Authentic services in that moment. 
 •	User can access to each service separately to know the details.
 •	User can add this service to his cart.
 •	User can confirm the service order from the cart and going to have a notification on that.
 •	User can also remove the service from the cart and also bookmark the service for later.
+•	User can get a serial schedule from that service center to take his vehicle.
+•	Users can also communicate with than by making an appointment. 
 
-3.1.4. Functional requirement 1.4
-ID: FR4
-Title: User Search-Web Application.
-Description: As a user, I want to look up for the promotional services in the application. So that I can get a discount on the services I’m ordering.
+
+3.1.3. Functional requirement 1.3
+ID: FR3
+Title: User Emergency Service-Web Application.
+Description: As a user, I want to see emergency services such as ambulance, urgent delivery, etc., so that I can help myself in times of need.
 Confirmation:
-•	User has to click the Promotional panel to see the Promotional services at that moment. 
-•	User can access to each service separately to know the discount details.
-•	User can add this service to his cart.
-•	User can confirm the service order from the cart and going to have a notification on that.
-•	User can also remove the service from the cart.
+•	User Can Have emergency services by clicking the emergency option on every page of the web application.
+•	Use can urgently communicate with the nearest pickup service, or maintenance store to pick his car, or ambulance service to transport a patient. In every time of emergency. 
+•	Use can avail the emergency service without any registration or any time killing ad. 
+
 
 
 3.1.5. Functional requirement 1.5
