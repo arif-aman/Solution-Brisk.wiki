@@ -209,21 +209,27 @@ Confirmation:
 3.1.5. Function requirement 1.5
 ID: FR5
 Title: User Payment - Web application
-Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send it to money.
+Description: As a user, I want to pay by credit card/other financial service order, so that I can easily send to money.
 Confirmation:
 •	User wants to pay using a new payment method, click the New Payment Method.
 •	For a specific payment method(credit/debit/bkash) in the Amount to Charge field, enter the amount that the customer wants to pay by using the payment method.
 •	Click Confirm., The order is confirmed and the Order Summary screen is displayed
+•	Users have the priorities to use multiple cards and save the card information.
+•	If the user does not have sufficient balance in the card, he can pay the rest of the bill by cash on delivery service. 
+
 
 
 3.1.6. Function requirement 1.6
 ID: FR6
 Title: User Home Service-Web application
-Description: As a user, I want to service nearby centers so that I can easily decide my home service.
+Description: As a user, I want to service nearby center so that I can easily decide my home 
+service.
 Confirmation:
-•	Users have the facility of the rich map provided by Google.
-•	Some locations will be identified by customizing a fixed range of local areas.
-•	It will easily help him/her out to find a near home service.
+• Users have the facility of the rich map provided by Google.
+• Some locations will be identified by customizing a fixed range of local areas.
+• It will easily help him/her out to find a near home service.
+• User Have the facility to look at the price of each service cost and working time of that specific service. 
+• There is an available discount for the registered member of this app.
 
 3.1.7. Functional requirement 1.7
 ID: FR7
