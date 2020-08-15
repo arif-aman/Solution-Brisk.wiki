@@ -1,0 +1,1 @@
+https://www.figma.com/proto/fcFmYtTCMvtuuPhjHuWOI0/Solution-Brisk?node-id=9%3A128&viewport=100%2C358%2C0.07810133695602417&scaling=scale-down
