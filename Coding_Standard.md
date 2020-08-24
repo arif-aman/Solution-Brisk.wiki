@@ -7,8 +7,9 @@ switch (condition) {
 case 1: action1;
  break; 
 case 2: action 2; 
-break; default: defaultaction; 
-break;
+ break; 
+ default: defaultaction; 
+ break;
  } 
 
 3. Function Calls: Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; space between commas and each parameter, and the semicolon. Example: 
