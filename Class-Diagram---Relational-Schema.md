@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/arif-aman/Solution-Brisk/master/Class%20Diagram%20%26%20Relational%20schemas.png
