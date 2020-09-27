@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/arif-aman/Solution-Brisk/master/Use%20Case%20Diagram.jpg)
