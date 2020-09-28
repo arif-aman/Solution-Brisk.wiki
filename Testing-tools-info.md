@@ -1,0 +1,1 @@
+used a testing tool named JMeter. Results are generated as an HTTP request and user thread was 50 and the loop was 2
